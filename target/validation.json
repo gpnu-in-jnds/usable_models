@@ -1,0 +1,238 @@
+{
+  "units": "mm",
+  "source_sha256": "58b61b79ff6576124d0b5485b50be2806a0e3e7e2158b7f2775ac6926b4c335f",
+  "parts": [
+    {
+      "file": "target_base.stl",
+      "sha256": "cf985e44a79d8cecbb1e0024891a0f8a0ae876d38175ae95c7a17fa6230a506f",
+      "passed": true,
+      "triangle_count": 2334,
+      "size_mm": [
+        100.0,
+        30.0,
+        140.850006
+      ],
+      "min_mm": [
+        -50.0,
+        -15.5,
+        0.0
+      ],
+      "max_mm": [
+        50.0,
+        14.5,
+        140.85000610351562
+      ],
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "inconsistent_winding_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "signed_volume_mm3": 40540.467153,
+      "openscad_log": "ECHO: \"DESIGN\", [[\"target_diameters_mm\", [100, 55, 30, 15]], [\"face_thicknesses_mm\", [3, 2, 2]], [\"local_face_back_z_mm\", 13.25], [\"local_face_front_z_mm\", 15.25], [\"ring_bore_mm\", 55.5], [\"face_tab_count_per_part\", 3], [\"face_tab_radial_tangential_length_mm\", [3, 6, 4]], [\"face_slot_radial_tangential_depth_mm\", [3.6, 6.6, 4.5]], [\"face_slot_clearance_per_side_mm\", 0.3], [\"face_slot_bottom_clearance_mm\", 0.5], [\"face_tab_tip_chamfer_mm\", 0.5], [\"face_slot_entry_chamfer_mm\", 0.5], [\"face_rest_radial_tangential_mm\", [7.8, 10.8]], [\"face_socket_wall_mm\", 1.6], [\"face_connection_radii_mm\", [21, 45]], [\"face_connection_angles_deg\", [90, 210, 330]], [\"center_height_mm\", 115], [\"support_width_thickness_exposed_height_mm\", [24, 5, 31]], [\"support_overlap_mm\", 4], [\"support_base_size_mm\", [50, 30, 4]], [\"tab_size_mm\", [8, 15, 4]], [\"tab_centers_xy_mm\", [[-14, -0.5], [14, -0.5]]], [\"tab_chamfer_mm\", 0.5], [\"slot_size_mm\", [8.6, 15.6, 3]], [\"slot_clearance_per_side_mm\", 0.3], [\"slot_entry_chamfer_mm\", 0.6], [\"box_size_mm\", [150, 150, 30]], [\"box_wall_top_mm\", [3, 3]]]\nGeometries in cache: 26\nGeometry cache size in bytes: 583112\nCGAL Polyhedrons in cache: 21\nCGAL cache size in bytes: 11966384\nTotal rendering time: 0:00:04.861\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     1169\n   Halfedges:    4054\n   Edges:        2027\n   Halffacets:   1750\n   Facets:        875\n   Volumes:         2"
+    },
+    {
+      "file": "target_inner.stl",
+      "sha256": "94c3a75545ef271c5a5ad783382ab3c4c3a589920c18a31e0618d46821c8389c",
+      "passed": true,
+      "triangle_count": 4076,
+      "size_mm": [
+        55.0,
+        55.0,
+        6.0
+      ],
+      "min_mm": [
+        -27.5,
+        -27.5,
+        0.0
+      ],
+      "max_mm": [
+        27.5,
+        27.5,
+        6.0
+      ],
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "inconsistent_winding_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "signed_volume_mm3": 4932.135186,
+      "openscad_log": "Geometries in cache: 17\nGeometry cache size in bytes: 499096\nCGAL Polyhedrons in cache: 10\nCGAL cache size in bytes: 9913184\nTotal rendering time: 0:00:06.207\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     2040\n   Halfedges:    6664\n   Edges:        3332\n   Halffacets:   2604\n   Facets:       1302\n   Volumes:         2"
+    },
+    {
+      "file": "target_outer_ring.stl",
+      "sha256": "b410439a16addd538afb7797c3d9e5a1d1f7dc46922976bdaa2083c12cafa8ff",
+      "passed": true,
+      "triangle_count": 1872,
+      "size_mm": [
+        100.0,
+        100.0,
+        6.0
+      ],
+      "min_mm": [
+        -50.0,
+        -50.0,
+        0.0
+      ],
+      "max_mm": [
+        50.0,
+        50.0,
+        6.0
+      ],
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "inconsistent_winding_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "signed_volume_mm3": 11067.261298,
+      "openscad_log": "Geometries in cache: 9\nGeometry cache size in bytes: 391896\nCGAL Polyhedrons in cache: 7\nCGAL cache size in bytes: 3037072\nTotal rendering time: 0:00:01.445\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      936\n   Halfedges:    3352\n   Edges:        1676\n   Halffacets:   1490\n   Facets:        745\n   Volumes:         2"
+    },
+    {
+      "file": "target_box.stl",
+      "sha256": "e5670f52218931a2f6b42dc95911a7811c8c488ea9b437a60cc3deeaf7d1411c",
+      "passed": true,
+      "triangle_count": 100,
+      "size_mm": [
+        150.0,
+        150.0,
+        30.0
+      ],
+      "min_mm": [
+        -75.0,
+        -74.5,
+        0.0
+      ],
+      "max_mm": [
+        75.0,
+        75.5,
+        30.0
+      ],
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "inconsistent_winding_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "signed_volume_mm3": 114305.040133,
+      "openscad_log": "Geometries in cache: 9\nGeometry cache size in bytes: 212752\nCGAL Polyhedrons in cache: 6\nCGAL cache size in bytes: 317776\nTotal rendering time: 0:00:00.331\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:       48\n   Halfedges:     160\n   Edges:          80\n   Halffacets:     70\n   Facets:         35\n   Volumes:         2"
+    }
+  ],
+  "limits": "Geometry/topology, continuous conservative face insertion envelopes and sampled box clearances only; no physical fit, fatigue or load test.",
+  "design": {
+    "target_diameters_mm": [
+      100,
+      55,
+      30,
+      15
+    ],
+    "face_thicknesses_mm": [
+      3,
+      2,
+      2
+    ],
+    "local_face_back_z_mm": 13.25,
+    "local_face_front_z_mm": 15.25,
+    "ring_bore_mm": 55.5,
+    "face_tab_count_per_part": 3,
+    "face_tab_radial_tangential_length_mm": [
+      3,
+      6,
+      4
+    ],
+    "face_slot_radial_tangential_depth_mm": [
+      3.6,
+      6.6,
+      4.5
+    ],
+    "face_slot_clearance_per_side_mm": 0.3,
+    "face_slot_bottom_clearance_mm": 0.5,
+    "face_tab_tip_chamfer_mm": 0.5,
+    "face_slot_entry_chamfer_mm": 0.5,
+    "face_rest_radial_tangential_mm": [
+      7.8,
+      10.8
+    ],
+    "face_socket_wall_mm": 1.6,
+    "face_connection_radii_mm": [
+      21,
+      45
+    ],
+    "face_connection_angles_deg": [
+      90,
+      210,
+      330
+    ],
+    "center_height_mm": 115,
+    "support_width_thickness_exposed_height_mm": [
+      24,
+      5,
+      31
+    ],
+    "support_overlap_mm": 4,
+    "support_base_size_mm": [
+      50,
+      30,
+      4
+    ],
+    "tab_size_mm": [
+      8,
+      15,
+      4
+    ],
+    "tab_centers_xy_mm": [
+      [
+        -14,
+        -0.5
+      ],
+      [
+        14,
+        -0.5
+      ]
+    ],
+    "tab_chamfer_mm": 0.5,
+    "slot_size_mm": [
+      8.6,
+      15.6,
+      3
+    ],
+    "slot_clearance_per_side_mm": 0.3,
+    "slot_entry_chamfer_mm": 0.6,
+    "box_size_mm": [
+      150,
+      150,
+      30
+    ],
+    "box_wall_top_mm": [
+      3,
+      3
+    ]
+  },
+  "clearance_checks": {
+    "interference": {
+      "passed": true,
+      "log": "Geometries in cache: 57\nGeometry cache size in bytes: 1477016\nCGAL Polyhedrons in cache: 52\nCGAL cache size in bytes: 38433456\nTotal rendering time: 0:00:19.541\nCurrent top level object is empty."
+    },
+    "insertion": {
+      "passed": true,
+      "log": "Geometries in cache: 36\nGeometry cache size in bytes: 795864\nCGAL Polyhedrons in cache: 44\nCGAL cache size in bytes: 28328568\nTotal rendering time: 0:00:13.370\nCurrent top level object is empty."
+    },
+    "face_insertion": {
+      "passed": true,
+      "log": "Geometries in cache: 46\nGeometry cache size in bytes: 1201712\nCGAL Polyhedrons in cache: 30\nCGAL cache size in bytes: 13803792\nTotal rendering time: 0:00:08.410\nCurrent top level object is empty."
+    },
+    "outer_removal": {
+      "passed": true,
+      "log": "Geometries in cache: 27\nGeometry cache size in bytes: 722192\nCGAL Polyhedrons in cache: 15\nCGAL cache size in bytes: 16881152\nTotal rendering time: 0:00:09.359\nCurrent top level object is empty."
+    },
+    "visual_obstruction": {
+      "passed": true,
+      "log": "Geometries in cache: 21\nGeometry cache size in bytes: 425672\nCGAL Polyhedrons in cache: 9\nCGAL cache size in bytes: 401248\nTotal rendering time: 0:00:00.888\nCurrent top level object is empty."
+    }
+  }
+}

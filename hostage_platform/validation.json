@@ -1,0 +1,1178 @@
+{
+  "units": "mm",
+  "source_sha256": "903df17915a797ed2893641a659da8d280428397bac62fd1181eebcda76ebe95",
+  "preserved_parameters": {
+    "TOTAL_LENGTH": 400.0,
+    "PLATFORM_WIDTH": 150.0,
+    "PLATFORM_HEIGHT": 100.0,
+    "LEFT_LENGTH": 125.0,
+    "MIDDLE_LENGTH": 150.0,
+    "RIGHT_LENGTH": 125.0,
+    "TOP_THICKNESS": 3.0,
+    "WALL_THICKNESS": 3.0,
+    "SEAM_GAP": 0.5
+  },
+  "platform_shell_unchanged": true,
+  "parts": {
+    "left": {
+      "file": "hostage_platform_left.stl",
+      "sha256": "3df1f025dec856c694b4cc00219377d8c6a7a06eb25ab7eb478599768d16ba7d",
+      "passed": true,
+      "triangle_count": 124,
+      "size_mm": [
+        135.350006,
+        150.0,
+        100.0
+      ],
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        135.35000610351562,
+        150.0,
+        100.0
+      ],
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "inconsistent_winding_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "signed_volume_mm3": 174966.086598,
+      "openscad_log": "Geometries in cache: 14\nGeometry cache size in bytes: 11920\nCGAL Polyhedrons in cache: 10\nCGAL cache size in bytes: 437632\nTotal rendering time: 0:00:00.461\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:       64\n   Halfedges:     200\n   Edges:         100\n   Halffacets:     80\n   Facets:         40\n   Volumes:         2"
+    },
+    "middle": {
+      "file": "hostage_platform_middle.stl",
+      "sha256": "dc20c93a6969b341a156168ff592decf1f13c88fd5d5dc121479c95be692b999",
+      "passed": true,
+      "triangle_count": 252,
+      "size_mm": [
+        149.5,
+        150.0,
+        100.0
+      ],
+      "min_mm": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        149.75,
+        150.0,
+        100.0
+      ],
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "inconsistent_winding_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "signed_volume_mm3": 176952.43724,
+      "openscad_log": "Geometries in cache: 15\nGeometry cache size in bytes: 11784\nCGAL Polyhedrons in cache: 14\nCGAL cache size in bytes: 673056\nTotal rendering time: 0:00:00.650\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      128\n   Halfedges:     400\n   Edges:         200\n   Halffacets:    156\n   Facets:         78\n   Volumes:         2"
+    },
+    "right": {
+      "file": "hostage_platform_right.stl",
+      "sha256": "8b654eb8231514e3d9bba0f66a4faefcd3c0791f7b966ab4b084db6766912ad1",
+      "passed": true,
+      "triangle_count": 124,
+      "size_mm": [
+        135.349999,
+        150.0,
+        100.0
+      ],
+      "min_mm": [
+        -10.34999942779541,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        125.0,
+        150.0,
+        100.0
+      ],
+      "components": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "inconsistent_winding_edges": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "signed_volume_mm3": 174966.085233,
+      "openscad_log": "Geometries in cache: 15\nGeometry cache size in bytes: 12648\nCGAL Polyhedrons in cache: 11\nCGAL cache size in bytes: 496256\nTotal rendering time: 0:00:00.488\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:       64\n   Halfedges:     200\n   Edges:         100\n   Halffacets:     80\n   Facets:         40\n   Volumes:         2"
+    }
+  },
+  "checks": {
+    "top_holes_removed": {
+      "passed": true,
+      "former_bore_grid_rays": 2187
+    },
+    "interference": {
+      "passed": true,
+      "log": "Geometries in cache: 31\nGeometry cache size in bytes: 24432\nCGAL Polyhedrons in cache: 33\nCGAL cache size in bytes: 1701360\nTotal rendering time: 0:00:01.688\nCurrent top level object is empty."
+    },
+    "insertion_left": {
+      "passed": true,
+      "log": "Geometries in cache: 27\nGeometry cache size in bytes: 22536\nCGAL Polyhedrons in cache: 24\nCGAL cache size in bytes: 1203664\nTotal rendering time: 0:00:01.133\nCurrent top level object is empty."
+    },
+    "insertion_right": {
+      "passed": true,
+      "log": "Geometries in cache: 27\nGeometry cache size in bytes: 22536\nCGAL Polyhedrons in cache: 25\nCGAL cache size in bytes: 1262288\nTotal rendering time: 0:00:01.150\nCurrent top level object is empty."
+    },
+    "vertical_motion": {
+      "passed": true,
+      "method": "Continuous conservative whole-part swept volumes",
+      "upright_lift_interval_mm": [
+        0,
+        30
+      ],
+      "x_y_rotation_fixed": true,
+      "middle_fixed": true,
+      "applies_to_insertion_and_removal": true
+    }
+  },
+  "section_measurements": [
+    {
+      "name": "closed_top_at_former_bore",
+      "part": "left",
+      "axis": "z",
+      "origin_mm": [
+        50,
+        75,
+        0
+      ],
+      "expected_mm": [
+        0,
+        3
+      ],
+      "measured_mm": [
+        0.0,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "top_thickness",
+      "part": "left",
+      "axis": "z",
+      "origin_mm": [
+        50,
+        15,
+        0
+      ],
+      "expected_mm": [
+        0,
+        3
+      ],
+      "measured_mm": [
+        0.0,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "side_walls_and_open_bottom",
+      "part": "left",
+      "axis": "y",
+      "origin_mm": [
+        50,
+        0,
+        50
+      ],
+      "expected_mm": [
+        0,
+        3,
+        147,
+        150
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        147.0,
+        150.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unchanged_shell_ends",
+      "part": "left",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        75,
+        1.5
+      ],
+      "expected_mm": [
+        0,
+        124.75
+      ],
+      "measured_mm": [
+        0.0,
+        124.75
+      ],
+      "passed": true
+    },
+    {
+      "name": "closed_top_at_former_bore",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        75,
+        75,
+        0
+      ],
+      "expected_mm": [
+        0,
+        3
+      ],
+      "measured_mm": [
+        0.0,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "top_thickness",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        75,
+        15,
+        0
+      ],
+      "expected_mm": [
+        0,
+        3
+      ],
+      "measured_mm": [
+        0.0,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "side_walls_and_open_bottom",
+      "part": "middle",
+      "axis": "y",
+      "origin_mm": [
+        75,
+        0,
+        50
+      ],
+      "expected_mm": [
+        0,
+        3,
+        147,
+        150
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        147.0,
+        150.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unchanged_shell_ends",
+      "part": "middle",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        75,
+        1.5
+      ],
+      "expected_mm": [
+        0.25,
+        149.75
+      ],
+      "measured_mm": [
+        0.25,
+        149.75
+      ],
+      "passed": true
+    },
+    {
+      "name": "closed_top_at_former_bore",
+      "part": "right",
+      "axis": "z",
+      "origin_mm": [
+        75,
+        75,
+        0
+      ],
+      "expected_mm": [
+        0,
+        3
+      ],
+      "measured_mm": [
+        0.0,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "top_thickness",
+      "part": "right",
+      "axis": "z",
+      "origin_mm": [
+        75,
+        15,
+        0
+      ],
+      "expected_mm": [
+        0,
+        3
+      ],
+      "measured_mm": [
+        0.0,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "side_walls_and_open_bottom",
+      "part": "right",
+      "axis": "y",
+      "origin_mm": [
+        75,
+        0,
+        50
+      ],
+      "expected_mm": [
+        0,
+        3,
+        147,
+        150
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        147.0,
+        150.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unchanged_shell_ends",
+      "part": "right",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        75,
+        1.5
+      ],
+      "expected_mm": [
+        0.25,
+        125
+      ],
+      "measured_mm": [
+        0.25,
+        125.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_thickness",
+      "part": "left",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        30,
+        12
+      ],
+      "expected_mm": [
+        0,
+        3,
+        129.35,
+        133.35
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        129.35000610351562,
+        133.35000610351562
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_depth_and_integrated_cap",
+      "part": "left",
+      "axis": "z",
+      "origin_mm": [
+        131.35,
+        30,
+        0
+      ],
+      "expected_mm": [
+        0,
+        24
+      ],
+      "measured_mm": [
+        0.0,
+        24.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_tip_45deg_chamfer",
+      "part": "left",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        30,
+        23.6
+      ],
+      "expected_mm": [
+        0,
+        3,
+        129.75,
+        132.95
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        129.74999961853572,
+        132.95000495910824
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_thickness",
+      "part": "left",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        120,
+        12
+      ],
+      "expected_mm": [
+        0,
+        3,
+        129.35,
+        133.35
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        129.35000610351562,
+        133.35000610351562
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_depth_and_integrated_cap",
+      "part": "left",
+      "axis": "z",
+      "origin_mm": [
+        131.35,
+        120,
+        0
+      ],
+      "expected_mm": [
+        0,
+        24
+      ],
+      "measured_mm": [
+        0.0,
+        24.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_tip_45deg_chamfer",
+      "part": "left",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        120,
+        23.6
+      ],
+      "expected_mm": [
+        0,
+        3,
+        129.75,
+        132.95
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        129.74999961853575,
+        132.95000495910827
+      ],
+      "passed": true
+    },
+    {
+      "name": "two_12mm_tabs",
+      "part": "left",
+      "axis": "y",
+      "origin_mm": [
+        131.35,
+        0,
+        12
+      ],
+      "expected_mm": [
+        24,
+        36,
+        114,
+        126
+      ],
+      "measured_mm": [
+        24.0,
+        36.0,
+        114.0,
+        126.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_thickness",
+      "part": "right",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        30,
+        12
+      ],
+      "expected_mm": [
+        -8.35,
+        -4.35,
+        122,
+        125
+      ],
+      "measured_mm": [
+        -8.34999942779541,
+        -4.34999942779541,
+        122.0,
+        125.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_depth_and_integrated_cap",
+      "part": "right",
+      "axis": "z",
+      "origin_mm": [
+        -6.35,
+        30,
+        0
+      ],
+      "expected_mm": [
+        0,
+        24
+      ],
+      "measured_mm": [
+        0.0,
+        24.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_tip_45deg_chamfer",
+      "part": "right",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        30,
+        23.6
+      ],
+      "expected_mm": [
+        -7.949999999999999,
+        -4.75,
+        122,
+        125
+      ],
+      "measured_mm": [
+        -7.949999713898158,
+        -4.749999141692662,
+        122.0,
+        125.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_thickness",
+      "part": "right",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        120,
+        12
+      ],
+      "expected_mm": [
+        -8.35,
+        -4.35,
+        122,
+        125
+      ],
+      "measured_mm": [
+        -8.34999942779541,
+        -4.34999942779541,
+        122.0,
+        125.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_depth_and_integrated_cap",
+      "part": "right",
+      "axis": "z",
+      "origin_mm": [
+        -6.35,
+        120,
+        0
+      ],
+      "expected_mm": [
+        0,
+        24
+      ],
+      "measured_mm": [
+        0.0,
+        24.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "pin_tip_45deg_chamfer",
+      "part": "right",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        120,
+        23.6
+      ],
+      "expected_mm": [
+        -7.949999999999999,
+        -4.75,
+        122,
+        125
+      ],
+      "measured_mm": [
+        -7.949999713898158,
+        -4.749999141692662,
+        122.0,
+        125.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "two_12mm_tabs",
+      "part": "right",
+      "axis": "y",
+      "origin_mm": [
+        -6.35,
+        0,
+        12
+      ],
+      "expected_mm": [
+        24,
+        36,
+        114,
+        126
+      ],
+      "measured_mm": [
+        24.0,
+        36.0,
+        114.0,
+        126.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "slot_thickness",
+      "part": "middle",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        30,
+        12
+      ],
+      "expected_mm": [
+        0.25,
+        4.05,
+        8.65,
+        13.65,
+        136.35,
+        141.35,
+        145.95,
+        149.75
+      ],
+      "measured_mm": [
+        0.25,
+        4.049999237060547,
+        8.649999618530273,
+        13.649999618530273,
+        136.35000610351562,
+        141.35000610351562,
+        145.9499969482422,
+        149.75
+      ],
+      "passed": true
+    },
+    {
+      "name": "open_slot_and_3mm_floor",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        6.35,
+        30,
+        0
+      ],
+      "expected_mm": [
+        26,
+        29
+      ],
+      "measured_mm": [
+        26.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "seating_shoulder",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        9.85,
+        30,
+        0
+      ],
+      "expected_mm": [
+        6,
+        29
+      ],
+      "measured_mm": [
+        6.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "slot_thickness",
+      "part": "middle",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        120,
+        12
+      ],
+      "expected_mm": [
+        0.25,
+        4.05,
+        8.65,
+        13.65,
+        136.35,
+        141.35,
+        145.95,
+        149.75
+      ],
+      "measured_mm": [
+        0.25,
+        4.049999237060547,
+        8.649999618530273,
+        13.649999618530273,
+        136.35000610351562,
+        141.35000610351562,
+        145.9499969482422,
+        149.75
+      ],
+      "passed": true
+    },
+    {
+      "name": "open_slot_and_3mm_floor",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        6.35,
+        120,
+        0
+      ],
+      "expected_mm": [
+        26,
+        29
+      ],
+      "measured_mm": [
+        26.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "seating_shoulder",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        9.85,
+        120,
+        0
+      ],
+      "expected_mm": [
+        6,
+        29
+      ],
+      "measured_mm": [
+        6.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "two_12_6mm_slots",
+      "part": "middle",
+      "axis": "y",
+      "origin_mm": [
+        6.35,
+        0,
+        12
+      ],
+      "expected_mm": [
+        0,
+        3,
+        18.7,
+        23.7,
+        36.3,
+        41.3,
+        108.7,
+        113.7,
+        126.3,
+        131.3,
+        147,
+        150
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        18.700000762939453,
+        23.700000762939453,
+        36.29999923706055,
+        41.29999923706055,
+        108.69999694824219,
+        113.69999694824219,
+        126.30000305175781,
+        131.3000030517578,
+        147.0,
+        150.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "entry_chamfer_at_half_depth",
+      "part": "middle",
+      "axis": "y",
+      "origin_mm": [
+        6.35,
+        0,
+        6.4
+      ],
+      "expected_mm": [
+        0,
+        3,
+        18.7,
+        23.3,
+        36.7,
+        41.3,
+        108.7,
+        113.3,
+        126.7,
+        131.3,
+        147,
+        150
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        18.700000762939453,
+        23.300001525878905,
+        36.699998474121095,
+        41.29999923706055,
+        108.69999694824219,
+        113.29999961852846,
+        126.70000038147154,
+        131.3000030517578,
+        147.0,
+        150.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "slot_thickness",
+      "part": "middle",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        30,
+        12
+      ],
+      "expected_mm": [
+        0.25,
+        4.05,
+        8.65,
+        13.65,
+        136.35,
+        141.35,
+        145.95,
+        149.75
+      ],
+      "measured_mm": [
+        0.25,
+        4.049999237060547,
+        8.649999618530273,
+        13.649999618530273,
+        136.35000610351562,
+        141.35000610351562,
+        145.9499969482422,
+        149.75
+      ],
+      "passed": true
+    },
+    {
+      "name": "open_slot_and_3mm_floor",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        143.65,
+        30,
+        0
+      ],
+      "expected_mm": [
+        26,
+        29
+      ],
+      "measured_mm": [
+        26.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "seating_shoulder",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        147.15,
+        30,
+        0
+      ],
+      "expected_mm": [
+        6,
+        29
+      ],
+      "measured_mm": [
+        6.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "slot_thickness",
+      "part": "middle",
+      "axis": "x",
+      "origin_mm": [
+        0,
+        120,
+        12
+      ],
+      "expected_mm": [
+        0.25,
+        4.05,
+        8.65,
+        13.65,
+        136.35,
+        141.35,
+        145.95,
+        149.75
+      ],
+      "measured_mm": [
+        0.25,
+        4.049999237060547,
+        8.649999618530273,
+        13.649999618530273,
+        136.35000610351562,
+        141.35000610351562,
+        145.9499969482422,
+        149.75
+      ],
+      "passed": true
+    },
+    {
+      "name": "open_slot_and_3mm_floor",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        143.65,
+        120,
+        0
+      ],
+      "expected_mm": [
+        26,
+        29
+      ],
+      "measured_mm": [
+        26.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "seating_shoulder",
+      "part": "middle",
+      "axis": "z",
+      "origin_mm": [
+        147.15,
+        120,
+        0
+      ],
+      "expected_mm": [
+        6,
+        29
+      ],
+      "measured_mm": [
+        6.0,
+        29.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "two_12_6mm_slots",
+      "part": "middle",
+      "axis": "y",
+      "origin_mm": [
+        143.65,
+        0,
+        12
+      ],
+      "expected_mm": [
+        0,
+        3,
+        18.7,
+        23.7,
+        36.3,
+        41.3,
+        108.7,
+        113.7,
+        126.3,
+        131.3,
+        147,
+        150
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        18.700000762939453,
+        23.700000762939453,
+        36.29999923706055,
+        41.29999923706055,
+        108.69999694824219,
+        113.69999694824219,
+        126.30000305175781,
+        131.3000030517578,
+        147.0,
+        150.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "entry_chamfer_at_half_depth",
+      "part": "middle",
+      "axis": "y",
+      "origin_mm": [
+        143.65,
+        0,
+        6.4
+      ],
+      "expected_mm": [
+        0,
+        3,
+        18.7,
+        23.3,
+        36.7,
+        41.3,
+        108.7,
+        113.3,
+        126.7,
+        131.3,
+        147,
+        150
+      ],
+      "measured_mm": [
+        0.0,
+        3.0,
+        18.700000762939453,
+        23.300001525878905,
+        36.699998474121095,
+        41.29999923706055,
+        108.69999694824219,
+        113.29999961852846,
+        126.70000038147155,
+        131.3000030517578,
+        147.0,
+        150.0
+      ],
+      "passed": true
+    }
+  ],
+  "insert_mm_Y_X_Z": [
+    12,
+    4,
+    18
+  ],
+  "slot_mm_Y_X_Z": [
+    12.6,
+    4.6,
+    20
+  ],
+  "clearance_per_side_mm": 0.3,
+  "bottom_clearance_mm": 2,
+  "upright_slot_mouth_z_mm": 94,
+  "upright_slot_floor_z_mm": 74,
+  "upright_tab_tip_z_mm": 76,
+  "root_thickness_mm": 6,
+  "joint_centres_xy_mm": [
+    [
+      131.35,
+      30
+    ],
+    [
+      131.35,
+      120
+    ],
+    [
+      268.65,
+      30
+    ],
+    [
+      268.65,
+      120
+    ]
+  ],
+  "limitations": "Geometric/topological checks only; no physical print or load test.",
+  "printing": {
+    "orientation": "Unchanged: visible top on bed at print Z=0.",
+    "support": "Designed for no support with bridge-capable slicing; not slice/print verified.",
+    "cap_recess_max_bridge_mm": 16.6,
+    "slot_floor_short_bridge_mm": 4.6
+  },
+  "assembly_bounds_mm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      400.0,
+      150.0,
+      100.0
+    ]
+  ],
+  "seam_centres_x_mm": [
+    125,
+    275
+  ],
+  "measured_seam_gaps_mm": [
+    0.5,
+    0.5
+  ]
+}
